@@ -1,0 +1,19 @@
+.futebol {
+    background-color: rgb(190, 62, 62);
+    display: flex;/* deixando os itens lado a lado*/
+    justify-content: space-evenly; /* organização dos conteúdos */
+    align-items: center; /* alinhamento vertical */
+}
+
+.img-header {
+    width: 150px
+        /* largura de imagem*/
+}
+
+h1 {
+    color: blue;
+    /* cor de letra*/
+    font-size: 40px; /* Tamanho da letra */
+    
+
+}
