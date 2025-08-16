@@ -1,0 +1,17 @@
+.Volei {
+background-color: rgb(112, 47, 173);  
+display: flex;
+justify-content: center;
+align-items: center ;
+}
+
+.img-header {
+    width: 150px;
+}
+    
+h1 {
+  color: blue;  
+  font-size: 40px;
+}
+
+
