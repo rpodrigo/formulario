@@ -15,3 +15,59 @@ h1 {
 }
 
 
+.img-header {
+    width: 150px;
+}
+    
+h1 {
+  color: rgb(25, 189, 25);  
+  font-size: 40px;
+}
+
+.futebol-americano-01 {
+  background-color: rgb(75, 75, 201);
+  padding: 20px; /* respiro interno da sessão */
+  display: flex;/* deixando os itens lado a lado  */
+  justify-content: center; /* justificando /organizando os itens horizontal  */
+  align-items: center ; /* alinhamento vertical  */
+
+}
+.img-Futebol-americano-01 {
+  width: 350px; /* largura da imagem */
+
+}
+
+.paragrafo-section {
+  color: hsl(0, 78%, 21%); /* cor da letra */
+  font-size: 40px; /* tamanho da letra  */
+
+}
+  
+  .Futebol-americano-02 {
+    background-color: rgb(131, 2, 45);
+    padding: 20px; /* respiro interno da sessão */
+    display: flex;/* deixando os itens lado a lado  */
+    justify-content: center; /* justificando /organizando os itens horizontal  */
+    align-items: center ; /* alinhamento vertical  */
+
+  }
+
+
+.img-Futebol-americano-02 {
+  width: 350px; /* largura da imagem */
+
+}
+
+.paragrafo-section1{
+  color: hsl(0, 78%, 21%); /* cor da letra */
+  font-size: 40px; /* tamanho da letra  */
+
+}
+
+
+
+  
+    
+  
+
+ 
