@@ -1,100 +1,115 @@
 /* estilização header */
 .Volei {
-background-color: rgb(112, 47, 173);  
-display: flex;
-justify-content: center;
-align-items: center ;
+  background-color: rgb(112, 47, 173);
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 /*  */
 .img-header {
-    width: 150px;
+  width: 150px;
 }
-    
+
 h1 {
-  color: blue;  
+  color: blue;
   font-size: 40px;
 }
 
 
 .img-header {
-    width: 150px;
+  width: 150px;
 }
-    
+
 h1 {
-  color: rgb(25, 189, 25);  
+  color: rgb(25, 189, 25);
   font-size: 40px;
 }
 
 .futebol-americano-01 {
   background-color: rgb(75, 75, 201);
-  padding: 20px; /* respiro interno da sessão */
-  display: flex;/* deixando os itens lado a lado  */
-  justify-content: center; /* justificando /organizando os itens horizontal  */
-  align-items: center ; /* alinhamento vertical  */
-
+  padding: 20px;
+  /* respiro interno da sessão */
+  display: flex;
+  /* deixando os itens lado a lado  */
+  justify-content: center;
+  /* justificando /organizando os itens horizontal  */
+  align-items: center;
+  /* alinhamento vertical  */
+  gap: 25px;
 }
+
 .img-Futebol-americano-01 {
-  width: 350px; /* largura da imagem */
+  width: 350px;
+  /* largura da imagem */
 
 }
 
 .paragrafo-section {
-  color: #840943; /* cor da letra */
-  font-size: 40px; /* tamanho da letra  */
+  color: #840943;
+  /* cor da letra */
+  font-size: 40px;
+  /* tamanho da letra  */
 
 }
-  
-  .Futebol-americano-02 {
-    background-color: rgb(131, 2, 45);
-    padding: 20px; /* respiro interno da sessão */
-    display: flex;/* deixando os itens lado a lado  */
-    justify-content: center; /* justificando /organizando os itens horizontal  */
-    align-items: center ; /* alinhamento vertical  */
 
-  }
+.Futebol-americano-02 {
+  background-color: rgb(131, 2, 45);
+  padding: 20px;
+  /* respiro interno da sessão */
+  display: flex;
+  /* deixando os itens lado a lado  */
+  justify-content: center;
+  /* justificando /organizando os itens horizontal  */
+  align-items: center;
+  /* alinhamento vertical  */
+  gap: 25px;
+}
 
 
 .img-Futebol-americano-01 {
-  width: 350px; /* largura da imagem */
+  width: 350px;
+  /* largura da imagem */
 
 }
 
 .paragrafo-section1 {
-  color: hsl(0, 78%, 21%); /* cor da letra */
-  font-size: 40px; /* tamanho da letra  */
-
-  }
-
-  
-
-  .Futebol-americano-03 {
-    background-color: rgb(131, 2, 45);
-    padding: 20px; /* respiro interno da sessão */
-    display: flex;/* deixando os itens lado a lado  */
-    justify-content: center; /* justificando /organizando os itens horizontal  */
-    align-items: center ; /* alinhamento vertical  */
+  color: hsl(0, 0%, 100%);
+  /* cor da letra */
+  font-size: 40px;
+  /* tamanho da letra  */
 
 }
 
-.section-02 {
+
+
+.Futebol-americano-03 {
+  background-image: url(imagem/athlete-1840437_1280.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center left;
+  background-attachment: fixed;
+  padding: 250px;
+  /* respiro interno da sessão */
+
+
+
+  display: flex;
+  /* deixando os itens lado a lado  */
+  justify-content: center;
+  /* justificando /organizando os itens horizontal  */
+  align-items: center;
+  /* alinhamento vertical  */
 
 }
 
-.section-03 {
-   background-position:center;  
+.bola {
+  color: white;
+  font-size: 35px;
 }
 
 
-
-
-
-
-
-
-
-  
-    
-  
-
- 
+.img-esporte-avançado {
+  color: #ac2005;
+  font-size: 35px;
+}
